@@ -1,4 +1,4 @@
-# GCC
+# GCC-Investment-Intelligence
 
 # Food, Energy, and Water (FEW) Nexus Dashboard
 
